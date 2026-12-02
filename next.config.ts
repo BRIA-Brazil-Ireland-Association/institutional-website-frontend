@@ -31,6 +31,14 @@ const nextConfig: NextConfig = {
         source: "/pt-BR/relatorio-2026/evento-interesse",
         destination: "/report-2026/event-interest/pt/index.html",
       },
+      {
+        source: "/en/report-2026/gallery",
+        destination: "/report-2026/gallery/en/index.html",
+      },
+      {
+        source: "/pt-BR/relatorio-2026/galeria",
+        destination: "/report-2026/gallery/pt/index.html",
+      },
     ];
   },
 };

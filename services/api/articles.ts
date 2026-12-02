@@ -5,12 +5,14 @@ import { keepPreviousData, useQuery } from "@tanstack/react-query";
 
 export type Article = {
   title: string;
+  subtitle?: string | null;
   slug: string;
   excerpt?: string | null;
   content?: string | null;
   date?: string | null;
   author?: string | null;
   coverImage?: CmsEntry | null;
+  coverCaption?: string | null;
 };
 
 export type ArticlesPagination = {
