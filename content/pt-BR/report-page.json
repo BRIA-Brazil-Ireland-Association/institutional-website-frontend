@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "title": "Brazilian Talent in Ireland · Relatório BRIA 2026",
+    "description": "1.897 profissionais brasileiros na Irlanda responderam à pesquisa BRIA 2026. Receba o relatório e veja o que as respostas revelam sobre o talento brasileiro no país."
+  },
+  "pill": "BRIA · Relatório 2026",
+  "hero": {
+    "titleLight": "1.897 profissionais brasileiros na Irlanda responderam.",
+    "titleBold": "Veja o que as respostas\u00a0revelam.",
+    "ledeTitle": "Brazilian Talent in Ireland",
+    "ledeRest": " é o primeiro relatório da BRIA sobre os brasileiros qualificados que vivem na Irlanda: em que se formaram, onde trabalham hoje e o que existe entre uma coisa e\u00a0outra."
+  },
+  "form": {
+    "titleLight": "Preencha o formulário e",
+    "titleBold": "receba o relatório\u00a0agora",
+    "subtitle": "PDF gratuito, com download na hora. Relatório em\u00a0inglês.",
+    "fields": {
+      "name": {
+        "label": "Nome completo",
+        "placeholder": "Seu nome completo"
+      },
+      "email": {
+        "label": "E-mail",
+        "placeholder": "nome@exemplo.com"
+      },
+      "organisation": {
+        "label": "Organização",
+        "optional": "(opcional)",
+        "placeholder": "Empresa, instituição ou equipe"
+      },
+      "profile": {
+        "label": "Eu sou",
+        "placeholder": "Selecione uma opção",
+        "options": [
+          {
+            "value": "A Brazilian professional in Ireland",
+            "label": "Profissional brasileiro(a) na Irlanda"
+          },
+          {
+            "value": "An employer or recruiter",
+            "label": "Empregador(a) ou recrutador(a)"
+          },
+          {
+            "value": "From the public sector or policy",
+            "label": "Do setor público ou de políticas públicas"
+          },
+          {
+            "value": "From education or research",
+            "label": "Da área de educação ou pesquisa"
+          },
+          {
+            "value": "From a community organisation",
+            "label": "De uma organização comunitária"
+          },
+          {
+            "value": "From the media",
+            "label": "Da imprensa"
+          },
+          {
+            "value": "Other",
+            "label": "Outro"
+          }
+        ]
+      }
+    },
+    "consent": {
+      "before": "Concordo que a BRIA armazene meus dados para me dar acesso ao relatório, conforme a ",
+      "linkLabel": "política de\u00a0privacidade",
+      "after": "."
+    },
+    "updates": "Quero receber novidades e convites para eventos da BRIA. Você pode cancelar quando\u00a0quiser.",
+    "submit": "Receber o relatório",
+    "error": "Algo deu errado. Verifique sua conexão e tente de novo.",
+    "success": {
+      "title": "Obrigado",
+      "before": "O download deve começar automaticamente. Se não começar, ",
+      "linkLabel": "baixe o relatório\u00a0aqui",
+      "after": "."
+    },
+    "soon": {
+      "title": "Em\u00a0breve",
+      "text": "O relatório ainda não foi lançado. Volte em breve para\u00a0baixá-lo."
+    }
+  },
+  "source": {
+    "pill": "Sobre a\u00a0pesquisa",
+    "titleLight": "De onde vêm",
+    "titleBold": "esses\u00a0dados?",
+    "text": "Entre outubro de 2024 e julho de 2026, 1.897 profissionais brasileiros que vivem na Irlanda responderam à pesquisa da BRIA. Contaram sobre a formação, a carreira e a vida aqui. O relatório lê essas respostas passo a\u00a0passo.",
+    "note": "A participação foi voluntária, por isso os resultados descrevem quem respondeu, não toda a comunidade brasileira na\u00a0Irlanda.",
+    "imageAlt": "Ponte Samuel Beckett, em Dublin, refletida no rio Liffey",
+    "photoBy": "Foto: ",
+    "photoAuthor": "Yanhao Fang",
+    "photoOn": " no ",
+    "photoSite": "Unsplash",
+    "stats": [
+      {
+        "value": "1.897",
+        "label": "respondentes"
+      },
+      {
+        "value": "22",
+        "label": "meses de\u00a0coleta"
+      },
+      {
+        "value": "40+",
+        "label": "áreas de\u00a0formação"
+      },
+      {
+        "value": "10",
+        "label": "capítulos"
+      }
+    ]
+  },
+  "journey": {
+    "pill": "O que você vai\u00a0encontrar",
+    "titleLight": "Um relatório,",
+    "titleBold": "três\u00a0perguntas",
+    "subtitle": "Do tamanho do descompasso a quem pode ajudar a\u00a0reduzi-lo.",
+    "steps": [
+      {
+        "title": "O descompasso",
+        "description": "Quantos trabalham na área em que se formaram, e onde estão os\u00a0outros.",
+        "chapters": "Capítulos 01 e\u00a002"
+      },
+      {
+        "title": "As barreiras",
+        "description": "O que mantém profissionais qualificados fora da área, mesmo quando estão prontos em todos os\u00a0critérios.",
+        "chapters": "Capítulos 03 a\u00a005"
+      },
+      {
+        "title": "Os caminhos",
+        "description": "Quanto isso custa, por que tantos ficam e quem está em posição de\u00a0agir.",
+        "chapters": "Capítulos 06 a\u00a010"
+      }
+    ],
+    "note": "as respostas estão\nno\u00a0relatório"
+  },
+  "closing": {
+    "titleLight": "O talento já está aqui.",
+    "titleBold": "Vamos **aproximá-lo** das\u00a0oportunidades.",
+    "text": "Preencha o formulário e baixe o relatório\u00a0completo.",
+    "cta": "Receber o relatório"
+  },
+  "sponsors": {
+    "title": "Apoiadores"
+  }
+}

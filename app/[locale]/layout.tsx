@@ -1,6 +1,3 @@
-import { AnnouncementBar } from "@/components/ui/announcement-bar";
-import { Footer } from "@/components/ui/footer";
-import { Navbar } from "@/components/ui/navbar";
 import { routing } from "@/i18n/routing";
 import { AppProviders } from "@/providers/app-providers";
 import {
@@ -167,12 +164,7 @@ export default async function LocaleLayout({
           type="application/ld+json"
         />
         <NextIntlClientProvider>
-          <AppProviders globalContent={globalContent}>
-            <AnnouncementBar />
-            <Navbar />
-            {children}
-            <Footer />
-          </AppProviders>
+          <AppProviders globalContent={globalContent}>{children}</AppProviders>
         </NextIntlClientProvider>
       </body>
       <Analytics />
