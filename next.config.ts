@@ -47,14 +47,6 @@ const nextConfig: NextConfig = {
         destination: "/en/report-2026/event-interest",
         permanent: true,
       },
-      {
-        source: "/en/report-2026/gallery",
-        destination: "/report-2026/gallery/en/index.html",
-      },
-      {
-        source: "/pt-BR/relatorio-2026/galeria",
-        destination: "/report-2026/gallery/pt/index.html",
-      },
     ];
   },
   async rewrites() {
