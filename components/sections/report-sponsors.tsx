@@ -113,7 +113,7 @@ const SponsorsSkeleton = () => (
     aria-hidden="true"
     className="flex list-none flex-wrap justify-center gap-(--gap) [--gap:20px] max-[560px]:[--gap:12px]"
   >
-    {[0, 1, 2].map((item) => (
+    {[0, 1].map((item) => (
       <li
         className="flex-none basis-[calc((100%-3*var(--gap))/4)] max-[960px]:basis-[calc((100%-2*var(--gap))/3)] max-[560px]:basis-[calc((100%-var(--gap))/2)] max-[560px]:last:hidden"
         key={item}
