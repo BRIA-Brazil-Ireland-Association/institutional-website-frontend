@@ -108,6 +108,22 @@ const SponsorList = ({
   );
 };
 
+const SponsorsSkeleton = () => (
+  <ul
+    aria-hidden="true"
+    className="flex list-none flex-wrap justify-center gap-(--gap) [--gap:20px] max-[560px]:[--gap:12px]"
+  >
+    {[0, 1, 2].map((item) => (
+      <li
+        className="flex-none basis-[calc((100%-3*var(--gap))/4)] max-[960px]:basis-[calc((100%-2*var(--gap))/3)] max-[560px]:basis-[calc((100%-var(--gap))/2)] max-[560px]:last:hidden"
+        key={item}
+      >
+        <span className="bg-report-page border-report-rule block aspect-video animate-pulse rounded-[14px] border-[1.5px]" />
+      </li>
+    ))}
+  </ul>
+);
+
 export const ReportSponsors = ({
   className,
   page,
@@ -117,15 +133,16 @@ export const ReportSponsors = ({
   page: EventSponsorsPage;
   title: string;
 }) => {
-  const { data } = useEventSponsors(page);
+  const { data, isPending } = useEventSponsors(page);
   const sponsors = processSponsors(data);
 
-  if (!sponsors.length) {
+  if (!isPending && !sponsors.length) {
     return null;
   }
 
   return (
     <section
+      aria-busy={isPending || undefined}
       aria-labelledby="sponsors-title"
       className={cn("text-center", className)}
     >
@@ -134,7 +151,9 @@ export const ReportSponsors = ({
           {title}
         </ReportPill>
         <div className="mt-8">
-          {sponsors.length <= STATIC_MAX ? (
+          {isPending ? (
+            <SponsorsSkeleton />
+          ) : sponsors.length <= STATIC_MAX ? (
             <SponsorList sponsors={sponsors} />
           ) : (
             <div className="group overflow-hidden mask-[linear-gradient(90deg,transparent,#000_8%,#000_92%,transparent)] motion-reduce:mask-none">
