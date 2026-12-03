@@ -37,16 +37,6 @@ type LeadFormErrors = Partial<Record<string, boolean>>;
 const getReportPdfUrl = (locale: string) =>
   `/api/report-download?lang=${locale === "pt-BR" ? "pt" : "en"}`;
 
-const downloadReport = (url: string) => {
-  const link = document.createElement("a");
-
-  link.href = url;
-  link.download = "";
-  document.body.appendChild(link);
-  link.click();
-  link.remove();
-};
-
 export const ReportLeadForm = ({
   content,
   locale,
@@ -61,9 +51,12 @@ export const ReportLeadForm = ({
   const reportPdfUrl = getReportPdfUrl(locale);
   const { consent, fields, success } = content;
 
-  const mutation = useReportLeadMutation(() => {
+  const [downloadUrl, setDownloadUrl] = useState(reportPdfUrl);
+
+  const mutation = useReportLeadMutation((url) => {
+    setDownloadUrl(url);
     setIsSent(true);
-    downloadReport(reportPdfUrl);
+    window.open(url, "_blank", "noopener");
   });
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
@@ -127,7 +120,9 @@ export const ReportLeadForm = ({
               {content.titleBold}
             </span>
           </h2>
-          <p className="text-report-muted mt-2 text-sm">{content.subtitle}</p>
+          <p className="text-report-muted mt-2 text-sm leading-[1.6]">
+            {content.subtitle}
+          </p>
 
           <ReportFormField
             hasError={errors.name}
@@ -249,8 +244,9 @@ export const ReportLeadForm = ({
             {success.before}
             <a
               className="text-report-green font-semibold underline underline-offset-[3px]"
-              download
-              href={reportPdfUrl}
+              href={downloadUrl}
+              rel="noopener"
+              target="_blank"
             >
               {success.linkLabel}
             </a>

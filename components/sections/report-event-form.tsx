@@ -167,7 +167,9 @@ export const ReportEventForm = ({
               {text.formTitleBold}
             </span>
           </h2>
-          <p className="text-report-muted mt-2 text-sm">{text.formSubtitle}</p>
+          <p className="text-report-muted mt-2 text-sm leading-[1.6]">
+            {text.formSubtitle}
+          </p>
 
           <ReportFormField
             hasError={errors.name}
@@ -259,7 +261,7 @@ export const ReportEventForm = ({
               {content.form.error}
             </p>
           )}
-          <p className="text-report-muted mt-3.5 text-center text-xs">
+          <p className="text-report-muted mt-3.5 text-center text-xs leading-[1.6]">
             {text.note}
           </p>
         </form>

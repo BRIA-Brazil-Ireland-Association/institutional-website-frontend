@@ -21,7 +21,7 @@ export const ReportClosingAction = ({
 
   return (
     <>
-      <p className="relative mx-auto mt-[18px] max-w-[560px] text-lg font-light text-white/85">
+      <p className="relative mx-auto mt-[18px] max-w-[560px] text-lg leading-[1.6] font-light text-white/85">
         {text}
       </p>
       <Button

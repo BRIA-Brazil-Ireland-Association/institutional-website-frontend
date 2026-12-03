@@ -18,7 +18,9 @@ export const ReportStatusMessage = ({
     <div className="border-report-yellow text-report-green mx-auto grid size-[84px] place-items-center rounded-full border-[10px]">
       {icon}
     </div>
-    <h3 className="text-report-ink mt-[22px] text-2xl">{title}</h3>
+    <h3 className="text-report-ink mt-[22px] text-2xl leading-[1.6]">
+      {title}
+    </h3>
     <p className="text-report-muted mt-2.5 text-[15px]">{children}</p>
   </div>
 );

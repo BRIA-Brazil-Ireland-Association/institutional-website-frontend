@@ -1,0 +1,655 @@
+{
+  "title": "A noite de lançamento em fotos | Relatório BRIA 2026",
+  "description": "O Relatório BRIA 2026 foi lançado com a nossa comunidade, parceiros e convidados em Dublin. Estes são os momentos da noite.",
+  "pill": "1 de dezembro de 2026 · IBAT College Dublin",
+  "hero": {
+    "titleLight": "A noite de lançamento,",
+    "titleBold": "em fotos",
+    "lede": "O Relatório BRIA 2026 foi lançado com a nossa comunidade, parceiros e convidados em Dublin. Estes são os momentos da noite.",
+    "cta": "Baixe o relatório",
+    "coverAlt": "Um convidado sorrindo diante da tela Brazilian Talent in Ireland no lançamento",
+    "photoCount": "81 fotos",
+    "photosBy": "Fotos:"
+  },
+  "photoCredit": {
+    "name": "Manu Camargo",
+    "url": "https://www.manucamargo.com"
+  },
+  "lightbox": {
+    "label": "Foto",
+    "close": "Fechar",
+    "previous": "Foto anterior",
+    "next": "Próxima foto",
+    "counterOf": "de",
+    "download": "Baixar foto"
+  },
+  "tileDownload": "Baixar foto",
+  "thanks": {
+    "line": "Obrigado a todos que tornaram esta noite possível.",
+    "sponsorsLabel": "Patrocinadores",
+    "supportersLabel": "Apoiadores",
+    "credit": "Fotos:",
+    "sponsors": [
+      {
+        "file": "ibat.webp",
+        "alt": "IBAT College Dublin"
+      },
+      {
+        "file": "ha.webp",
+        "alt": "Hughes & Associates"
+      },
+      {
+        "file": "mcgrath.webp",
+        "alt": "McGrath Mullan LLP"
+      },
+      {
+        "file": "ondetem.webp",
+        "alt": "Onde Tem?"
+      },
+      {
+        "file": "bakeithappen.webp",
+        "alt": "Bake it Happen"
+      }
+    ],
+    "supporters": [
+      {
+        "file": "embassy.webp",
+        "alt": "Embaixada do Brasil em Dublin"
+      },
+      {
+        "file": "consul-galway.webp",
+        "alt": "Consulado Honorário do Brasil em Galway"
+      },
+      {
+        "file": "consul-cork.webp",
+        "alt": "Cônsul Honorário do Brasil em Cork"
+      },
+      {
+        "file": "consul-limerick.webp",
+        "alt": "Consulado Honorário do Brasil em Limerick"
+      }
+    ]
+  },
+  "thanksCard": {
+    "title": "Obrigado por baixar!",
+    "before": "Vai compartilhar? Dê o crédito à fotógrafa e marque a ",
+    "after": ".",
+    "handle": "@brazil.ireland.association",
+    "shareLabel": "Compartilhar a galeria",
+    "copyLink": "Copiar link da galeria",
+    "copyCredit": "Copiar crédito",
+    "copied": "Copiado",
+    "creditLine": "Foto: Manu Camargo para a BRIA (Brazil-Ireland Association)",
+    "shareText": "A noite de lançamento do Relatório BRIA 2026, em fotos",
+    "close": "Fechar"
+  },
+  "photos": [
+    {
+      "file": "DSC04141.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=13CigiousISXw9TO57f8jzLek1QFd0e4K"
+    },
+    {
+      "file": "DSC04143.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1AGFnAjVbeEl3CKrjYpWP0ZOJw-iMgO4Y"
+    },
+    {
+      "file": "DSC04144.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=11pFDLp1mj3W5srVo8D3YsIvXLAdqhTtY"
+    },
+    {
+      "file": "DSC04152.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1iin1-0bdbWLsi-jDkMupuD6q9HWKgOC2"
+    },
+    {
+      "file": "DSC04157.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1gp1LCfIUzkcBrxQowLA6q8QLWgSRbS75"
+    },
+    {
+      "file": "DSC04162.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1TSHPwJRwPVBxqeQ5REvH3uSoizN-xA-X"
+    },
+    {
+      "file": "DSC04169.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1RLhDGWPh2L4cQjAegeUEIVxxFI7ZmAq4"
+    },
+    {
+      "file": "DSC04177.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1g3XWo1m292Z8zbXvUhLYX2-Ofk_kltMt"
+    },
+    {
+      "file": "DSC04181.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1Wux51SlQNTDrsx5PHbu1YQz7_dQrjhh3"
+    },
+    {
+      "file": "DSC04186.webp",
+      "width": 621,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1HoODrpxbUQOg4U845IODBckXjeYtJIwc"
+    },
+    {
+      "file": "DSC04189-2.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1WFfBtWnseNIr2vyZegLMhYjhGcG6jOtF"
+    },
+    {
+      "file": "DSC04195.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1kF9Aus-i2-NbCbMHldfNfkoOiv8_kijU"
+    },
+    {
+      "file": "DSC04199.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=12wN28P9URCI2vBzNhNoBKXZVioOqaDIE"
+    },
+    {
+      "file": "DSC04202.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1cPNOgZe9bJ1M58OcgVneRawiH_17iMX6"
+    },
+    {
+      "file": "DSC04205.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1ZXIW03b9ejycnTmRNChrsQQ0JwiIw1GE"
+    },
+    {
+      "file": "DSC04208.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1RgnDjOrr80IxodL2DUkDgT7el34vssBS"
+    },
+    {
+      "file": "DSC04210.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1s2iGc5euvPGF6RtjcwSiNophvjfRmK0b"
+    },
+    {
+      "file": "DSC04211.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1sjv2Zws83fcr09i9DQgMbD-nz-hYBoaV"
+    },
+    {
+      "file": "DSC04214.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1GH3eDYJjFqmq3TFw7gKJp5T-f8G-9hBi"
+    },
+    {
+      "file": "DSC04217.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1EFmc3z05e1k-T-NadeiDRa8IWp0NtgzW"
+    },
+    {
+      "file": "DSC04220.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=11w5nIo_GBM_B3ApTkcEiWCjlVQUswPSS"
+    },
+    {
+      "file": "DSC04224.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1hWhVWjLyw2DrdzSYKmOJetKrFfkfDnGj"
+    },
+    {
+      "file": "DSC04229.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1H8G9kD_yvPnAcrEOrN20dfliMPNnxpqE"
+    },
+    {
+      "file": "DSC04232.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1FA3vDa5IPzR0NSrVjaEj4VoDCoCLAF_Z"
+    },
+    {
+      "file": "DSC04237.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1p0MZLjCAi30CMOpsDsc2j-YCCAdpHoX2"
+    },
+    {
+      "file": "DSC04238.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Convidados chegando ao lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1HddB5DdgQGN-JDmweyUvDSlBChQh4TtF"
+    },
+    {
+      "file": "DSC04245.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1vfFgNR-e-ODkV3i22ZTSG-kWxpSxaVCW"
+    },
+    {
+      "file": "DSC04249.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1oM556_rK0awofBufPA1QjhWf_CywN434"
+    },
+    {
+      "file": "DSC04256.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1-VWe0rOHznPLqaB-fqqsu1BJX4cgxBdD"
+    },
+    {
+      "file": "DSC04263.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1UbpxOd9BIp3gZ6Op7s6-C6Yxuup4zB5C"
+    },
+    {
+      "file": "DSC04277.webp",
+      "width": 663,
+      "height": 900,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1Tr5OUsjxfqzY3M6UO5f9SABdZTBVa57j"
+    },
+    {
+      "file": "DSC04284.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1pL3TegBwUhukeUeFR_oidGceMOOF-GhB"
+    },
+    {
+      "file": "DSC04286.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1og46xu3zhbBvv9gpKZdWYghTe3OJAhro"
+    },
+    {
+      "file": "DSC04292.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1DJ31d_vW5TzdWyve3lHpGgoAPgpBI8Pb"
+    },
+    {
+      "file": "DSC04300.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=15hepXbW9GsbsEkRsMQI8rzrn3wTrDQrO"
+    },
+    {
+      "file": "DSC04305.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1jvXdhTPy3x1DRSLRcYUA1W1qc2IDsFNG"
+    },
+    {
+      "file": "DSC04306.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1L8vxmiKqpJwKcmKwwhbohmqysDWVa9tS"
+    },
+    {
+      "file": "DSC04307.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1vSWizjBiI9BW8j6_4a1HoEcyFBWNLVwT"
+    },
+    {
+      "file": "DSC04313.webp",
+      "width": 628,
+      "height": 900,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1weXBKZU4Bph8M7SJjdSSSe_62tS-X8H1"
+    },
+    {
+      "file": "DSC04315.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1is7nqYoauufD83kVI8upK9mvFZkEQBdG"
+    },
+    {
+      "file": "DSC04342.webp",
+      "width": 662,
+      "height": 900,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1G2Q1w3_IWh3-di3UZy6q2FwHdlbUv4MX"
+    },
+    {
+      "file": "DSC04349.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Abertura do lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1EpsTswrQDLC4kzBBLZ1CIHN1XRAeV4Sx"
+    },
+    {
+      "file": "DSC04362.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1Bjt8t1ZZJyppICcVwnWQPpxN4wNrNcp-"
+    },
+    {
+      "file": "DSC04385.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=13aLvXa9vZ5VdhRmGXH9gKwGJQiPLHB2A"
+    },
+    {
+      "file": "DSC04398.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1l10LCpGFok9NXDCkWGoAtTo5oYIOXDU3"
+    },
+    {
+      "file": "DSC04400.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1nCaOBDuQ4lok69W5il4tQzfHHZzYLCJD"
+    },
+    {
+      "file": "DSC04401.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1OEk7k3gz3MR7IME2fOGoVv6GtuhlTWEi"
+    },
+    {
+      "file": "DSC04403.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1hrhjtiJNGV-25xv9y6f1N4EiyiInGkwJ"
+    },
+    {
+      "file": "DSC04404.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1ryETisbEPXES55YjiKEwqo5Z1mua1-OU"
+    },
+    {
+      "file": "DSC04407.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1f9n9IiU5NIwiHNoeOg0qddS4LHlnX4qy"
+    },
+    {
+      "file": "DSC04409.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1gn4ZQUV0qFSbpBkKQHOjr0sq4vQr-8Kq"
+    },
+    {
+      "file": "DSC04411.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1TNDU1Fggiu--d3itLRT0PVemsjtMmY1l"
+    },
+    {
+      "file": "DSC04413.webp",
+      "width": 900,
+      "height": 612,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1w2ItOvc7V-Ieo8cezZ2pGjaEAHoYGuqe"
+    },
+    {
+      "file": "DSC04418.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1vuaV0rnOywRx3X3Hw81SL-BNIXCTDPQf"
+    },
+    {
+      "file": "DSC04420.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1T7J30nL_NBdwGRacE_KfrM2r090RY06R"
+    },
+    {
+      "file": "DSC04423.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=14gyagGFG0XM3ZHT-iNitxhd3eWQi9iha"
+    },
+    {
+      "file": "DSC04429.webp",
+      "width": 900,
+      "height": 634,
+      "alt": "Apresentação e painel no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1IydMI1S3ffbUASTuA1hffhx_yFh3gFTr"
+    },
+    {
+      "file": "DSC04442-2.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1aVCLjnDdSpetWms_hkB6xwV7YKkURIWC"
+    },
+    {
+      "file": "DSC04456.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1-oNp4VfcB10YDZmL_FtaeMt9p7aF1TJY"
+    },
+    {
+      "file": "DSC04457.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=10z5hH5jADusHZXBVpi4UhAjRkZ0JOxi7"
+    },
+    {
+      "file": "DSC04460.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1bISQb6EaMjKdxdTOZZzBODHGxQFF5o-q"
+    },
+    {
+      "file": "DSC04462.webp",
+      "width": 900,
+      "height": 597,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1eyXQLL7eCxMgenslhSCRfiBHV38xa9BK"
+    },
+    {
+      "file": "DSC04463.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1NO9ZByxHA7D4mejQ8dpPhWHPvvQ12v_e"
+    },
+    {
+      "file": "DSC04469.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1e_eeXPGY3srf7VbsryZ-4AoI0DYe0LgN"
+    },
+    {
+      "file": "DSC04470.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1YQMNfONrkJyKx7z5SYYCZ10lG1PLYW_G"
+    },
+    {
+      "file": "DSC04473.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1Cxz6T9mCi4CLHyI4_ZH8T9mmNsgrCZyo"
+    },
+    {
+      "file": "DSC04475.webp",
+      "width": 590,
+      "height": 900,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1IWZ-tsy6m5tYg_mRHLhqZftFlQDEwhNR"
+    },
+    {
+      "file": "DSC04476.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=13GdIz-j0_lBicuVDkwNQiPcUVGzIqGUO"
+    },
+    {
+      "file": "DSC04477.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1KsPziO4-eDTpWhBX-igSUZpD5H2yMt9L"
+    },
+    {
+      "file": "DSC04478.webp",
+      "width": 900,
+      "height": 644,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=15egfdNXlPhhRVfwJl51_d3SiAaEGnMCT"
+    },
+    {
+      "file": "DSC04485.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1qI1AYCIKMU2S9hunLFMDfV12aP78--xD"
+    },
+    {
+      "file": "DSC04486.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1NumHbd-Qf2O6UHMeenoAwGMzoli-lgCB"
+    },
+    {
+      "file": "DSC04488.webp",
+      "width": 640,
+      "height": 900,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1QkawqAyMVNlzH2gsRs4v-J9-v6PGJan8"
+    },
+    {
+      "file": "DSC04490.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1KP-eod-Bfw09Sh2yZpCqeybVXGeLrBlo"
+    },
+    {
+      "file": "DSC04493.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1cHlY6g5ZPDXC0zBbVXBeAHKxVFPqNwl6"
+    },
+    {
+      "file": "DSC04496.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=151J-InoGnxKe_fo-Ce4__UmqdDsJNifJ"
+    },
+    {
+      "file": "DSC04500.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1gQPtm5x2M-ERandP7x8yxfRy1VPhihd8"
+    },
+    {
+      "file": "DSC04504.webp",
+      "width": 606,
+      "height": 900,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1gfViexOVxrPddVPvtpOGPrSL-A6a9M6m"
+    },
+    {
+      "file": "DSC04507.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=18XqMRUQfISpktONXwyNyE3ZW99jAG45n"
+    },
+    {
+      "file": "DSC04513.webp",
+      "width": 900,
+      "height": 650,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1NCf2LqTeapxdely7171NPxTVPamhu3yG"
+    },
+    {
+      "file": "DSC04515.webp",
+      "width": 900,
+      "height": 600,
+      "alt": "Comunidade e convidados no lançamento do Relatório BRIA 2026",
+      "download": "https://drive.google.com/uc?export=download&id=1UJoe5YiQdFS7R1IViXvByax7HFWPUhcT"
+    }
+  ]
+}

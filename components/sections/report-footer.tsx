@@ -3,9 +3,11 @@ import { cn } from "@/libs/utils";
 import type { ReportChromeContent } from "@/services/report";
 
 export const ReportFooter = ({
+  className,
   content,
   tone,
 }: {
+  className?: string;
   content: ReportChromeContent["footer"];
   tone: "dark" | "light";
 }) => {
@@ -21,6 +23,7 @@ export const ReportFooter = ({
         tone === "dark"
           ? "bg-report-green pt-4 pb-6 text-white/60"
           : "bg-report-page text-report-muted pb-10",
+        className,
       )}
     >
       <p>

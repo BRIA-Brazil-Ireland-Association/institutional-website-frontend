@@ -36,16 +36,15 @@ const SponsorLogo = ({
   sponsor: EventSponsor;
 }) => {
   const image = (
-    <span className="relative size-full">
-      <Image
-        alt={isCopy ? "" : sponsor.name}
-        className="object-contain"
-        fill
-        sizes="190px"
-        src={sponsor.logo}
-        unoptimized
-      />
-    </span>
+    <Image
+      alt={isCopy ? "" : sponsor.name}
+      className="h-auto max-h-full w-auto max-w-full object-contain"
+      height={0}
+      sizes="190px"
+      src={sponsor.logo}
+      unoptimized
+      width={0}
+    />
   );
 
   if (sponsor.url) {

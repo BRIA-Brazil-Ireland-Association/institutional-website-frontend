@@ -114,9 +114,37 @@ export const useReportRelease = () => {
   });
 };
 
-export const useReportLeadMutation = (onSuccess?: () => void) => {
+const getReportDownloadUrl = async (lang: ReportLeadPayload["lang"]) => {
+  const fallbackUrl = `/api/report-download?lang=${lang}`;
+
+  try {
+    const response = await fetch(`${fallbackUrl}&format=json`, {
+      cache: "no-store",
+    });
+
+    if (!response.ok) {
+      return fallbackUrl;
+    }
+
+    const data = await response.json();
+
+    return typeof data?.url === "string" && data.url ? data.url : fallbackUrl;
+  } catch {
+    return fallbackUrl;
+  }
+};
+
+const submitReportLeadAndGetDownloadUrl = async (
+  payload: ReportLeadPayload,
+) => {
+  await submitReportLead(payload);
+
+  return getReportDownloadUrl(payload.lang);
+};
+
+export const useReportLeadMutation = (onSuccess?: (url: string) => void) => {
   return useMutation({
-    mutationFn: submitReportLead,
+    mutationFn: submitReportLeadAndGetDownloadUrl,
     onSuccess,
   });
 };

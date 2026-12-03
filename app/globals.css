@@ -39,6 +39,14 @@
     alternate-reverse;
   --animate-report-drift-1: report-float-a 18s ease-in-out infinite alternate;
   --animate-report-drift-2: report-float-b 20s ease-in-out infinite alternate;
+  --animate-report-thanks-in: report-thanks-in 0.25s ease;
+}
+
+@keyframes report-thanks-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 12px);
+  }
 }
 
 @keyframes report-float-a {

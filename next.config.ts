@@ -23,6 +23,16 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/pt-BR/report-2026/gallery",
+        destination: "/pt-BR/relatorio-2026/galeria",
+        permanent: true,
+      },
+      {
+        source: "/en/relatorio-2026/galeria",
+        destination: "/en/report-2026/gallery",
+        permanent: true,
+      },
+      {
         source: "/en/relatorio-2026",
         destination: "/en/report-2026",
         permanent: true,
@@ -53,6 +63,10 @@ const nextConfig: NextConfig = {
         {
           source: "/pt-BR/relatorio-2026/evento-interesse",
           destination: "/pt-BR/report-2026/event-interest",
+        },
+        {
+          source: "/pt-BR/relatorio-2026/galeria",
+          destination: "/pt-BR/report-2026/gallery",
         },
       ],
     };

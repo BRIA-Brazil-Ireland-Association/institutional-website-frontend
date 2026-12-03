@@ -112,8 +112,10 @@ export const ReportLanding = ({ locale }: { locale: string }) => {
               <span className="font-light">{source.titleLight}</span>{" "}
               <span className="font-bold">{source.titleBold}</span>
             </h2>
-            <p className="mt-5 text-lg text-pretty">{source.text}</p>
-            <p className="text-report-muted mt-3.5 text-sm text-pretty">
+            <p className="mt-5 text-lg leading-[1.6] text-pretty">
+              {source.text}
+            </p>
+            <p className="text-report-muted mt-3.5 text-sm leading-[1.6] text-pretty">
               {source.note}
             </p>
             <div className="mt-9 grid grid-cols-2 gap-3 lg:grid-cols-4">
@@ -150,7 +152,9 @@ export const ReportLanding = ({ locale }: { locale: string }) => {
               <span className="font-light">{journey.titleLight}</span>{" "}
               <span className="font-bold">{journey.titleBold}</span>
             </h2>
-            <p className="text-report-muted mt-4 text-lg">{journey.subtitle}</p>
+            <p className="text-report-muted mt-4 text-lg leading-[1.6]">
+              {journey.subtitle}
+            </p>
           </div>
 
           <ol className="mx-auto mt-16 grid max-w-[560px] list-none grid-cols-1 gap-8 lg:max-w-[1040px] lg:grid-cols-3 lg:gap-12">
