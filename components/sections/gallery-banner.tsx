@@ -1,4 +1,5 @@
 import { renderEmphasizedText } from "@/helpers/render-emphasized-text";
+import { getReportGalleryPageContent } from "@/services/report";
 import { getText } from "@/services/content";
 import { RenderCms } from "../ui/render-cms";
 import { SectionReveal } from "../ui/section-reveal";
@@ -64,7 +65,12 @@ export default function GalleryBanner({
                         </p>
                       )}
 
-                      <GalleryCarousel key={photos.length} slides={slides} />
+                      <GalleryCarousel
+                        key={photos.length}
+                        labels={getReportGalleryPageContent(locale).lightbox}
+                        photos={photos}
+                        slides={slides}
+                      />
                     </div>
                   </SectionReveal>
                 </div>
