@@ -15,6 +15,68 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-app-sans);
   --font-mono: var(--font-app-mono);
+  --color-report-green: #084727;
+  --color-report-green-mid: #009a54;
+  --color-report-green-bright: #3eb763;
+  --color-report-green-light: #70f1af;
+  --color-report-navy: #31287c;
+  --color-report-blue: #007ab2;
+  --color-report-cyan: #00b5d3;
+  --color-report-teal: #2e6971;
+  --color-report-yellow: #ffbb40;
+  --color-report-ink: #1a1a1a;
+  --color-report-text: #3d4040;
+  --color-report-muted: #6b6e6e;
+  --color-report-rule: #e1e3e3;
+  --color-report-page: #f9f9f9;
+  --color-report-error: #c0392b;
+  --animate-report-float-a: report-float-a 12s ease-in-out infinite alternate;
+  --animate-report-float-b: report-float-b 14s ease-in-out infinite alternate;
+  --animate-report-float-c: report-float-c 9s ease-in-out infinite alternate;
+  --animate-report-float-d: report-float-b 7s ease-in-out infinite
+    alternate-reverse;
+  --animate-report-float-v: report-float-v 16s ease-in-out infinite
+    alternate-reverse;
+  --animate-report-drift-1: report-float-a 18s ease-in-out infinite alternate;
+  --animate-report-drift-2: report-float-b 20s ease-in-out infinite alternate;
+  --animate-report-thanks-in: report-thanks-in 0.25s ease;
+}
+
+@keyframes report-thanks-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 12px);
+  }
+}
+
+@keyframes report-float-a {
+  to {
+    transform: translate(-80px, 90px) scale(1.04);
+  }
+}
+
+@keyframes report-float-b {
+  to {
+    transform: translate(90px, -60px);
+  }
+}
+
+@keyframes report-float-c {
+  to {
+    transform: translate(-50px, 60px);
+  }
+}
+
+@keyframes report-float-v {
+  to {
+    transform: translate(20px, -120px);
+  }
+}
+
+@keyframes report-sponsors-scroll {
+  to {
+    transform: translateX(-50%);
+  }
 }
 
 @media (prefers-reduced-motion: no-preference) {

@@ -63,6 +63,13 @@ export async function GET(request: Request) {
   const landingPage = new URL(LANDING_PAGES[lang], url.origin).toString();
   const pdfUrl = isReportReleased() ? await getReportPdfUrl() : null;
 
+  if (url.searchParams.get("format") === "json") {
+    return Response.json(
+      { url: pdfUrl ?? landingPage },
+      { headers: { "Cache-Control": "no-store" } },
+    );
+  }
+
   return new Response(null, {
     status: 307,
     headers: { "Cache-Control": "no-store", Location: pdfUrl ?? landingPage },

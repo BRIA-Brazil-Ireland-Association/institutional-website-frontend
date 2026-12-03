@@ -1,0 +1,107 @@
+{
+  "details": {
+    "pill": "BRIA · Evento de lançamento",
+    "date": "Terça-feira, 1º de dezembro de\u00a02026",
+    "time": {
+      "title": "Das 17h30 às 19h30",
+      "note": "Chegue a partir das 17h30. A apresentação começa às\u00a018h.",
+      "rows": [
+        {
+          "time": "17h30",
+          "label": "Recepção e networking",
+          "isMain": false
+        },
+        {
+          "time": "18h",
+          "label": "Lançamento do relatório",
+          "isMain": true
+        },
+        {
+          "time": "19h",
+          "label": "Networking",
+          "isMain": false
+        }
+      ]
+    },
+    "venue": "IBAT Dublin",
+    "address": "16-19 Wellington Quay, Temple Bar, Dublin 8, D02 TX49",
+    "mapsLabel": "Ver no Google Maps",
+    "language": "O evento é em\u00a0inglês"
+  },
+  "form": {
+    "fields": {
+      "name": {
+        "label": "Nome completo",
+        "placeholder": "Seu nome completo"
+      },
+      "email": {
+        "label": "E-mail",
+        "placeholder": "nome@exemplo.com"
+      },
+      "institution": {
+        "label": "Instituição",
+        "placeholder": "Empresa, instituição ou organização"
+      },
+      "phone": {
+        "label": "Telefone",
+        "optional": "(opcional)",
+        "codeLabel": "Código do país",
+        "placeholder": "87 123 4567",
+        "suggested": "Sugeridos",
+        "all": "Todos os países"
+      }
+    },
+    "updates": "Quero receber novidades e convites para eventos da BRIA. Você pode cancelar quando\u00a0quiser.",
+    "error": "Algo deu errado. Verifique sua conexão e tente de novo.",
+    "consentLinkLabel": "política de\u00a0privacidade"
+  },
+  "rsvp": {
+    "meta": {
+      "title": "Evento de lançamento · Relatório BRIA 2026",
+      "description": "Venha ao lançamento de Brazilian Talent in Ireland, o Relatório BRIA 2026. As vagas são limitadas: confirme sua presença."
+    },
+    "titleLight": "Brazilian Talent in Ireland:",
+    "titleBold": "venha ao\u00a0lançamento.",
+    "lede": "Um encontro com quem fez o primeiro relatório da BRIA sobre os brasileiros qualificados na Irlanda, e com as pessoas de quem ele fala. As vagas são limitadas, por isso pedimos que confirme sua\u00a0presença.",
+    "formTitleLight": "Confirme sua",
+    "formTitleBold": "presença",
+    "formSubtitle": "Leva menos de um\u00a0minuto.",
+    "consentBefore": "Concordo que a BRIA armazene meus dados para organizar minha vaga no evento, conforme a ",
+    "consentAfter": ".",
+    "submit": "Confirmar presença",
+    "note": "Mudou de planos? Avise a gente, para que a vaga fique com outra\u00a0pessoa.",
+    "success": {
+      "title": "Até\u00a0lá",
+      "before": "Sua vaga está registrada para ",
+      "after": ". Enviaremos local e horário antes do\u00a0evento."
+    }
+  },
+  "interest": {
+    "meta": {
+      "title": "Evento de lançamento · Registre seu interesse · Relatório BRIA 2026",
+      "description": "Quer ir ao lançamento de Brazilian Talent in Ireland, o Relatório BRIA 2026? As vagas são limitadas: registre seu interesse."
+    },
+    "titleLight": "Brazilian Talent in Ireland:",
+    "titleBold": "quer ir ao\u00a0lançamento?",
+    "lede": "A BRIA lança seu primeiro relatório sobre os brasileiros qualificados na Irlanda com um evento. Todas as vagas foram\u00a0preenchidas.",
+    "formTitleLight": "Registre",
+    "formTitleBold": "seu\u00a0interesse",
+    "formSubtitle": "Só seu nome e seu\u00a0e-mail.",
+    "consentBefore": "Concordo que a BRIA armazene meus dados para me contatar sobre o evento, conforme a ",
+    "consentAfter": ".",
+    "submit": "Registrar interesse",
+    "note": "Registrar interesse não garante uma\u00a0vaga.",
+    "success": {
+      "title": "Obrigado",
+      "before": "Vamos escrever para ",
+      "after": " sobre as vagas do\u00a0evento."
+    },
+    "closed": {
+      "title": "Inscrições\u00a0encerradas",
+      "text": "Todas as vagas do evento de lançamento foram preenchidas. Obrigado pelo\u00a0interesse."
+    }
+  },
+  "sponsors": {
+    "title": "Patrocinadores"
+  }
+}

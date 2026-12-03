@@ -1,0 +1,107 @@
+{
+  "details": {
+    "pill": "BRIA · Launch event",
+    "date": "Tuesday, 1 December\u00a02026",
+    "time": {
+      "title": "5:30pm to 7:30pm",
+      "note": "Arrive from 5:30pm. The presentation starts at\u00a06pm.",
+      "rows": [
+        {
+          "time": "5:30pm",
+          "label": "Welcome and networking",
+          "isMain": false
+        },
+        {
+          "time": "6:00pm",
+          "label": "Report launch",
+          "isMain": true
+        },
+        {
+          "time": "7:00pm",
+          "label": "Networking",
+          "isMain": false
+        }
+      ]
+    },
+    "venue": "IBAT Dublin",
+    "address": "16-19 Wellington Quay, Temple Bar, Dublin 8, D02 TX49",
+    "mapsLabel": "View on Google Maps",
+    "language": "The event is in\u00a0English"
+  },
+  "form": {
+    "fields": {
+      "name": {
+        "label": "Full name",
+        "placeholder": "Your full name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "name@example.com"
+      },
+      "institution": {
+        "label": "Institution",
+        "placeholder": "Company, institution or organisation"
+      },
+      "phone": {
+        "label": "Phone",
+        "optional": "(optional)",
+        "codeLabel": "Country code",
+        "placeholder": "87 123 4567",
+        "suggested": "Suggested",
+        "all": "All countries"
+      }
+    },
+    "updates": "Keep me posted on BRIA’s updates and events. You can unsubscribe at any\u00a0time.",
+    "error": "Something went wrong. Please check your connection and try again.",
+    "consentLinkLabel": "privacy\u00a0policy"
+  },
+  "rsvp": {
+    "meta": {
+      "title": "Launch event · BRIA Report 2026",
+      "description": "Join BRIA for the launch of Brazilian Talent in Ireland, the BRIA Report 2026. Places are limited: confirm your attendance."
+    },
+    "titleLight": "Brazilian Talent in Ireland:",
+    "titleBold": "join us for the\u00a0launch.",
+    "lede": "A gathering with the people behind BRIA's first report on qualified Brazilians in Ireland, and the people it speaks to. Places are limited, so please confirm your\u00a0attendance.",
+    "formTitleLight": "Confirm your",
+    "formTitleBold": "attendance",
+    "formSubtitle": "It takes less than a\u00a0minute.",
+    "consentBefore": "I agree that BRIA may store my details to manage my place at the event, as described in the ",
+    "consentAfter": ".",
+    "submit": "Confirm attendance",
+    "note": "Plans changed? Let us know, so we can offer your place to someone\u00a0else.",
+    "success": {
+      "title": "See you\u00a0there",
+      "before": "Your place is noted for ",
+      "after": ". We will send the venue and time before the\u00a0event."
+    }
+  },
+  "interest": {
+    "meta": {
+      "title": "Launch event · Register your interest · BRIA Report 2026",
+      "description": "Want to attend the launch of Brazilian Talent in Ireland, the BRIA Report 2026? Places are limited: register your interest."
+    },
+    "titleLight": "Brazilian Talent in Ireland:",
+    "titleBold": "want to join the\u00a0launch?",
+    "lede": "BRIA is launching its first report on qualified Brazilians in Ireland with an event. All places have been\u00a0taken.",
+    "formTitleLight": "Register",
+    "formTitleBold": "your\u00a0interest",
+    "formSubtitle": "Just your name and\u00a0email.",
+    "consentBefore": "I agree that BRIA may store my details to contact me about the event, as described in the ",
+    "consentAfter": ".",
+    "submit": "Register interest",
+    "note": "Registering interest does not guarantee a\u00a0place.",
+    "success": {
+      "title": "Thank\u00a0you",
+      "before": "We will write to ",
+      "after": " about places at the\u00a0event."
+    },
+    "closed": {
+      "title": "Registrations\u00a0closed",
+      "text": "All places for the launch event have been taken. Thank you for your\u00a0interest."
+    }
+  },
+  "sponsors": {
+    "title": "Sponsors"
+  }
+}

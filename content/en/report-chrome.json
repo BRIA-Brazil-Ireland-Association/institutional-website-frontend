@@ -1,0 +1,10 @@
+{
+  "header": {
+    "logoAlt": "BRIA, Brazil Ireland Association",
+    "languageLabel": "Language"
+  },
+  "footer": {
+    "homeAriaLabel": "Go to the BRIA website",
+    "cookieSettings": "Cookie settings"
+  }
+}

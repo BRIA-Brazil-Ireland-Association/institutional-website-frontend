@@ -1,0 +1,148 @@
+{
+  "meta": {
+    "title": "Brazilian Talent in Ireland · BRIA Report 2026",
+    "description": "1,897 Brazilian professionals in Ireland answered the BRIA 2026 survey. Get the report and see the gap between their qualifications and the jobs they hold."
+  },
+  "pill": "BRIA · Report 2026",
+  "hero": {
+    "titleLight": "1,897 Brazilian professionals in Ireland answered.",
+    "titleBold": "See what their answers\u00a0reveal.",
+    "ledeTitle": "Brazilian Talent in Ireland",
+    "ledeRest": " is BRIA's first report on qualified Brazilians living in Ireland: what they trained for, where they work today, and what stands between the\u00a0two."
+  },
+  "form": {
+    "titleLight": "Fill in the form and",
+    "titleBold": "get the report\u00a0now",
+    "subtitle": "Free PDF, downloads straight\u00a0away.",
+    "fields": {
+      "name": {
+        "label": "Full name",
+        "placeholder": "Your full name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "name@example.com"
+      },
+      "organisation": {
+        "label": "Organisation",
+        "optional": "(optional)",
+        "placeholder": "Company, institution or team"
+      },
+      "profile": {
+        "label": "I am",
+        "placeholder": "Select an option",
+        "options": [
+          {
+            "value": "A Brazilian professional in Ireland",
+            "label": "A Brazilian professional in Ireland"
+          },
+          {
+            "value": "An employer or recruiter",
+            "label": "An employer or recruiter"
+          },
+          {
+            "value": "From the public sector or policy",
+            "label": "From the public sector or policy"
+          },
+          {
+            "value": "From education or research",
+            "label": "From education or research"
+          },
+          {
+            "value": "From a community organisation",
+            "label": "From a community organisation"
+          },
+          {
+            "value": "From the media",
+            "label": "From the media"
+          },
+          {
+            "value": "Other",
+            "label": "Other"
+          }
+        ]
+      }
+    },
+    "consent": {
+      "before": "I agree that BRIA may store my details to give me access to the report, as described in the ",
+      "linkLabel": "privacy\u00a0policy",
+      "after": "."
+    },
+    "updates": "Keep me posted on BRIA’s updates and events. You can unsubscribe at any\u00a0time.",
+    "submit": "Get the report",
+    "error": "Something went wrong. Please check your connection and try again.",
+    "success": {
+      "title": "Thank\u00a0you",
+      "before": "Your download should start automatically. If it doesn’t, ",
+      "linkLabel": "download the report\u00a0here",
+      "after": "."
+    },
+    "soon": {
+      "title": "Coming\u00a0soon",
+      "text": "The report has not been released yet. Come back soon to download\u00a0it."
+    }
+  },
+  "source": {
+    "pill": "About the\u00a0research",
+    "titleLight": "Where does",
+    "titleBold": "this data come\u00a0from?",
+    "text": "Between October 2024 and July 2026, 1,897 Brazilian professionals living in Ireland answered the BRIA survey. They told us about their training, their careers and their life here. This report reads those answers one step at a\u00a0time.",
+    "note": "Participation was voluntary, so the results describe who responded, not the whole Brazilian community in\u00a0Ireland.",
+    "imageAlt": "Samuel Beckett Bridge in Dublin, reflected in the River Liffey",
+    "photoBy": "Photo: ",
+    "photoAuthor": "Yanhao Fang",
+    "photoOn": " on ",
+    "photoSite": "Unsplash",
+    "stats": [
+      {
+        "value": "1,897",
+        "label": "respondents"
+      },
+      {
+        "value": "22",
+        "label": "months of\u00a0fieldwork"
+      },
+      {
+        "value": "40+",
+        "label": "fields of\u00a0training"
+      },
+      {
+        "value": "10",
+        "label": "chapters"
+      }
+    ]
+  },
+  "journey": {
+    "pill": "What you will\u00a0find",
+    "titleLight": "One report,",
+    "titleBold": "three\u00a0questions",
+    "subtitle": "From the size of the gap to who can help close\u00a0it.",
+    "steps": [
+      {
+        "title": "The gap",
+        "description": "How many work in the field they trained for, and where the others end\u00a0up.",
+        "chapters": "Chapters 01 and\u00a002"
+      },
+      {
+        "title": "The barriers",
+        "description": "What keeps qualified people out of their field, even when they are ready on every\u00a0count.",
+        "chapters": "Chapters 03 to\u00a005"
+      },
+      {
+        "title": "The way forward",
+        "description": "What it costs, why so many stay, and who is in a position to\u00a0act.",
+        "chapters": "Chapters 06 to\u00a010"
+      }
+    ],
+    "note": "the answers are\nin the\u00a0report"
+  },
+  "closing": {
+    "titleLight": "The talent is already here.",
+    "titleBold": "Let’s help opportunity reach\u00a0it.",
+    "text": "Fill in the form and download the full\u00a0report.",
+    "cta": "Get the report"
+  },
+  "sponsors": {
+    "title": "Supporters"
+  }
+}
