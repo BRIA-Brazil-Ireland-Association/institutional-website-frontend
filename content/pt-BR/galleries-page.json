@@ -1,0 +1,42 @@
+{
+  "title": "Galerias de eventos | BRIA",
+  "description": "Fotos dos eventos da Brazil-Ireland Association (BRIA) na Irlanda. Abra uma galeria para ver todas as fotos e baixar as que quiser.",
+  "pill": "Eventos e Mídia",
+  "titleLight": "Galerias de",
+  "titleBold": "eventos",
+  "lede": "Fotos dos eventos da BRIA. Abra uma galeria para ver todas as fotos e baixar as que quiser.",
+  "ogImageAlt": "Eventos da comunidade BRIA na Irlanda",
+  "name": "Galerias de eventos",
+  "cards": [
+    {
+      "slug": "launch-2026",
+      "kicker": "1 de dezembro de 2026 · Dublin",
+      "title": "Noite de lançamento do Relatório BRIA 2026",
+      "image": "launch-cover.webp",
+      "mark": null,
+      "markPosition": null
+    },
+    {
+      "slug": "linkedin-coach-2026",
+      "kicker": "26 de novembro de 2026 · Dublin",
+      "title": "LinkedIn Coach: Gen Z Edition",
+      "image": "lcc-cover.webp",
+      "mark": null,
+      "markPosition": null
+    },
+    {
+      "slug": "career-readiness-2026",
+      "kicker": "7 de novembro de 2026 · Dublin | Cork",
+      "title": "Career Readiness Program",
+      "image": "crp-cover.webp",
+      "mark": "crp-mark.svg",
+      "markPosition": "bl"
+    }
+  ],
+  "teaser": {
+    "eyebrow": "Galerias de eventos",
+    "title": "Reviva nossos eventos",
+    "description": "Fotos dos nossos eventos mais recentes, para baixar à vontade.",
+    "cta": "Ver todas as galerias"
+  }
+}

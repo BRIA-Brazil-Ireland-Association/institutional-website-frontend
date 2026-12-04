@@ -47,6 +47,26 @@ const nextConfig: NextConfig = {
         destination: "/en/report-2026/event-interest",
         permanent: true,
       },
+      {
+        source: "/pt-BR/galleries",
+        destination: "/pt-BR/galerias",
+        permanent: true,
+      },
+      {
+        source: "/pt-BR/galleries/:slug",
+        destination: "/pt-BR/galerias/:slug",
+        permanent: true,
+      },
+      {
+        source: "/en/galerias",
+        destination: "/en/galleries",
+        permanent: true,
+      },
+      {
+        source: "/en/galerias/:slug",
+        destination: "/en/galleries/:slug",
+        permanent: true,
+      },
     ];
   },
   async rewrites() {
@@ -67,6 +87,14 @@ const nextConfig: NextConfig = {
         {
           source: "/pt-BR/relatorio-2026/galeria",
           destination: "/pt-BR/report-2026/gallery",
+        },
+        {
+          source: "/pt-BR/galerias",
+          destination: "/pt-BR/galleries",
+        },
+        {
+          source: "/pt-BR/galerias/:slug",
+          destination: "/pt-BR/galleries/:slug",
         },
       ],
     };

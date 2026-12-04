@@ -14,6 +14,15 @@ const staticPaths = [
   "/team",
 ];
 
+const galleryPaths = [
+  ["/en/galleries", "/pt-BR/galerias"],
+  [
+    "/en/galleries/career-readiness-2026",
+    "/pt-BR/galerias/career-readiness-2026",
+  ],
+  ["/en/galleries/linkedin-coach-2026", "/pt-BR/galerias/linkedin-coach-2026"],
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = routing.locales.flatMap((locale) =>
     staticPaths.map((path) => ({
@@ -27,5 +36,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   );
 
-  return [...staticPages, ...articlePages];
+  const galleryPages = galleryPaths.flatMap(([enPath, ptPath]) => {
+    const languages = {
+      en: `${SITE_URL}${enPath}`,
+      "pt-BR": `${SITE_URL}${ptPath}`,
+      "x-default": `${SITE_URL}${enPath}`,
+    };
+
+    return [enPath, ptPath].map((path) => ({
+      alternates: { languages },
+      url: `${SITE_URL}${path}`,
+    }));
+  });
+
+  return [...staticPages, ...articlePages, ...galleryPages];
 }

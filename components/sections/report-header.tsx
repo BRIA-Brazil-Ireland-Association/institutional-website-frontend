@@ -21,11 +21,13 @@ const ReportLanguageSwitch = ({
   label,
   locale,
   page,
+  paths,
   search,
 }: {
   label: string;
   locale: string;
-  page: ReportPageKey;
+  page?: ReportPageKey;
+  paths?: Record<string, string>;
   search: string;
 }) => (
   <div
@@ -53,7 +55,7 @@ const ReportLanguageSwitch = ({
           <Link
             aria-label={language.title}
             className="inline-flex min-h-11 items-center px-2 text-white/70 transition-colors hover:text-white"
-            href={`${getReportPath(page, language.locale)}${search}`}
+            href={`${paths?.[language.locale] ?? (page ? getReportPath(page, language.locale) : "/")}${search}`}
             hrefLang={language.locale}
             lang={language.locale}
             locale={language.locale}
@@ -80,11 +82,13 @@ export const ReportHeader = ({
   content,
   locale,
   page,
+  paths,
 }: {
   className?: string;
   content: ReportChromeContent["header"];
   locale: string;
-  page: ReportPageKey;
+  page?: ReportPageKey;
+  paths?: Record<string, string>;
 }) => (
   <header className={cn("absolute inset-x-0 top-0 z-5", className)}>
     <ReportContainer className="flex h-[76px] items-center justify-between gap-4">
@@ -108,6 +112,7 @@ export const ReportHeader = ({
             label={content.languageLabel}
             locale={locale}
             page={page}
+            paths={paths}
             search=""
           />
         }
@@ -116,6 +121,7 @@ export const ReportHeader = ({
           label={content.languageLabel}
           locale={locale}
           page={page}
+          paths={paths}
         />
       </Suspense>
     </ReportContainer>
