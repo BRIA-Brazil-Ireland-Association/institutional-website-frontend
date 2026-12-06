@@ -16,9 +16,19 @@ import type { ReportGalleryPageContent } from "@/services/report";
 import Image from "next/image";
 import { useState } from "react";
 
+type ReportGalleryViewerPhoto = {
+  alt: string;
+  download?: string;
+  file: string;
+  height: number;
+  width: number;
+};
+
 type ReportGalleryViewerProps = {
+  downloadPrefix?: string;
+  imageBase?: string;
   lightbox: ReportGalleryPageContent["lightbox"];
-  photos: ReportGalleryPageContent["photos"];
+  photos: ReportGalleryViewerPhoto[];
   thanksCard: ReportGalleryPageContent["thanksCard"];
   tileDownload: string;
 };
@@ -33,17 +43,19 @@ const IMAGE_BASE = "/assets/report-2026/gallery/img";
 const INSTAGRAM_URL = "https://www.instagram.com/brazil.ireland.association";
 
 const shareClassName =
-  "border-report-rule text-report-green hover:border-report-green-mid hover:bg-report-page grid size-9 cursor-pointer place-items-center rounded-full border-[1.5px] bg-white transition-colors";
+  "border-report-rule text-[var(--gallery-bg,#084727)] hover:border-[var(--gallery-mid,#009a54)] hover:bg-report-page grid size-9 cursor-pointer place-items-center rounded-full border-[1.5px] bg-white transition-colors";
 
 const ReportGalleryThanks = ({
   content,
+  imageBase,
   onClose,
   photo,
   state,
 }: {
   content: ReportGalleryPageContent["thanksCard"];
+  imageBase: string;
   onClose: () => void;
-  photo: ReportGalleryPageContent["photos"][number];
+  photo: ReportGalleryViewerPhoto;
   state: ThanksState;
 }) => {
   const [copied, setCopied] = useState<"credit" | "link" | null>(null);
@@ -72,7 +84,7 @@ const ReportGalleryThanks = ({
         alt=""
         className="h-[140px] w-[112px] rounded-xl object-cover max-[520px]:hidden"
         height={140}
-        src={`${IMAGE_BASE}/thumb/${photo.file}`}
+        src={`${imageBase}/thumb/${photo.file}`}
         unoptimized
         width={112}
       />
@@ -83,7 +95,7 @@ const ReportGalleryThanks = ({
         <p className="mt-1.5 text-sm leading-normal">
           {content.before}
           <a
-            className="text-report-green font-semibold underline"
+            className="font-semibold text-[var(--gallery-bg,#084727)] underline"
             href={INSTAGRAM_URL}
             rel="noopener"
             target="_blank"
@@ -98,7 +110,7 @@ const ReportGalleryThanks = ({
             className={cn(
               shareClassName,
               copied === "link" &&
-                "text-report-green-mid border-report-green-mid",
+                "border-[var(--gallery-mid,#009a54)] text-[var(--gallery-mid,#009a54)]",
             )}
             onClick={() => copy(state.url, "link")}
             title={content.copyLink}
@@ -150,8 +162,8 @@ const ReportGalleryThanks = ({
           <button
             aria-label={content.copyCredit}
             className={cn(
-              "text-report-green grid size-8 flex-none cursor-pointer place-items-center rounded-lg",
-              copied === "credit" && "text-report-green-mid",
+              "grid size-8 flex-none cursor-pointer place-items-center rounded-lg text-[var(--gallery-bg,#084727)]",
+              copied === "credit" && "text-[var(--gallery-mid,#009a54)]",
             )}
             onClick={() => copy(content.creditLine, "credit")}
             title={copied === "credit" ? content.copied : content.copyCredit}
@@ -170,6 +182,8 @@ const ReportGalleryThanks = ({
 };
 
 export const ReportGalleryViewer = ({
+  downloadPrefix,
+  imageBase = IMAGE_BASE,
   lightbox,
   photos,
   thanksCard,
@@ -182,9 +196,17 @@ export const ReportGalleryViewer = ({
   const lightboxPhotos = photos.map((photo) => ({
     alt: photo.alt,
     height: photo.height,
-    src: `${IMAGE_BASE}/full/${photo.file}`,
+    src: `${imageBase}/full/${photo.file}`,
     width: photo.width,
   }));
+
+  const getDownloadProps = (photo: ReportGalleryViewerPhoto) =>
+    downloadPrefix
+      ? {
+          download: `${downloadPrefix}${photo.file}`,
+          href: `${imageBase}/full/${photo.file}`,
+        }
+      : { href: photo.download };
 
   const openPhoto = (next: number) => {
     setIndex(next);
@@ -214,18 +236,18 @@ export const ReportGalleryViewer = ({
             alt={photo.alt}
             className="mb-4 inline-block w-full break-inside-avoid align-top max-[640px]:mb-2.5"
             height={photo.height}
-            href={`${IMAGE_BASE}/full/${photo.file}`}
+            href={`${imageBase}/full/${photo.file}`}
             isUnoptimized
             key={photo.file}
             onOpen={() => openPhoto(photoIndex)}
             sizes="(max-width: 640px) 50vw, 380px"
-            src={`${IMAGE_BASE}/thumb/${photo.file}`}
+            src={`${imageBase}/thumb/${photo.file}`}
             width={photo.width}
           >
             <a
               aria-label={tileDownload}
-              className="text-report-green absolute right-3 bottom-3 grid size-11 translate-y-1 place-items-center rounded-full bg-white/92 opacity-0 shadow-[0_6px_16px_rgba(0,0,0,.25)] transition-[opacity,transform] group-hover:translate-y-0 group-hover:opacity-100 focus-visible:translate-y-0 focus-visible:opacity-100 [@media(hover:none)]:right-2 [@media(hover:none)]:bottom-2 [@media(hover:none)]:size-[38px] [@media(hover:none)]:translate-y-0 [@media(hover:none)]:opacity-100"
-              href={photo.download}
+              className="absolute right-3 bottom-3 grid size-11 translate-y-1 place-items-center rounded-full bg-white/92 text-[var(--gallery-bg,#084727)] opacity-0 shadow-[0_6px_16px_rgba(0,0,0,.25)] transition-[opacity,transform] group-hover:translate-y-0 group-hover:opacity-100 focus-visible:translate-y-0 focus-visible:opacity-100 [@media(hover:none)]:right-2 [@media(hover:none)]:bottom-2 [@media(hover:none)]:size-[38px] [@media(hover:none)]:translate-y-0 [@media(hover:none)]:opacity-100"
+              {...getDownloadProps(photo)}
               onClick={() => showThanks(photoIndex, false)}
             >
               <DownloadSimpleIcon className="size-5" />
@@ -250,8 +272,8 @@ export const ReportGalleryViewer = ({
         photos={lightboxPhotos}
       >
         <a
-          className="bg-report-yellow text-report-green absolute right-5 bottom-4 inline-flex items-center justify-center gap-2.5 rounded-full px-[22px] py-3.5 text-[15px] leading-none font-semibold transition-all hover:-translate-y-px hover:shadow-[0_8px_24px_rgba(255,187,64,.35)]"
-          href={current.download}
+          className="absolute right-5 bottom-4 inline-flex items-center justify-center gap-2.5 rounded-full bg-[var(--gallery-accent,#ffbb40)] px-[22px] py-3.5 text-[15px] leading-none font-semibold text-[var(--gallery-ink,#084727)] transition-all hover:-translate-y-px hover:shadow-[0_8px_24px_rgba(255,187,64,.35)]"
+          {...getDownloadProps(current)}
           onClick={() => showThanks(index, true)}
         >
           <DownloadSimpleIcon className="size-4" />
@@ -260,6 +282,7 @@ export const ReportGalleryViewer = ({
         {thanks?.isInDialog && (
           <ReportGalleryThanks
             content={thanksCard}
+            imageBase={imageBase}
             onClose={() => setThanks(null)}
             photo={photos[thanks.index]}
             state={thanks}
@@ -270,6 +293,7 @@ export const ReportGalleryViewer = ({
       {thanks && !thanks.isInDialog && (
         <ReportGalleryThanks
           content={thanksCard}
+          imageBase={imageBase}
           onClose={() => setThanks(null)}
           photo={photos[thanks.index]}
           state={thanks}

@@ -1,4 +1,5 @@
 import { EventsBanner } from "@/components/sections/events-banner";
+import { GalleriesTeaser } from "@/components/sections/galleries-teaser";
 import {
   getContent,
   getObject,
@@ -31,5 +32,10 @@ export async function generateMetadata({
 export default async function Events({ params }: EventsProps) {
   const { locale } = await params;
 
-  return <EventsBanner locale={locale} compact={false} />;
+  return (
+    <>
+      <EventsBanner locale={locale} compact={false} />
+      <GalleriesTeaser locale={locale} />
+    </>
+  );
 }

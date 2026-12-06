@@ -166,7 +166,7 @@ export const GalleryLightbox = ({
           {current.caption}
         </p>
       )}
-      <p className="absolute inset-x-0 bottom-7 text-center text-sm tracking-[.08em] text-white/70 min-[641px]:bottom-[22px]">
+      <p className="pointer-events-none absolute inset-x-0 bottom-7 text-center text-sm tracking-[.08em] text-white/70 min-[641px]:bottom-[22px]">
         {index + 1} {labels.counterOf} {total}
       </p>
     </dialog>
