@@ -1,0 +1,802 @@
+{
+  "allGalleries": "Ver todas as galerias de eventos",
+  "learnMore": "Saiba mais",
+  "photosLabel": "fotos",
+  "breadcrumbs": {
+    "home": "Início",
+    "events": "Eventos e Mídia",
+    "galleries": "Galerias de eventos"
+  },
+  "lightbox": {
+    "label": "Foto",
+    "close": "Fechar",
+    "previous": "Foto anterior",
+    "next": "Próxima foto",
+    "counterOf": "de",
+    "download": "Baixar foto"
+  },
+  "tileDownload": "Baixar foto",
+  "thanksCard": {
+    "title": "Obrigado por baixar!",
+    "before": "Vai compartilhar? Marque a ",
+    "after": ".",
+    "handle": "@brazil.ireland.association",
+    "shareLabel": "Compartilhar a galeria",
+    "copyLink": "Copiar link da galeria",
+    "copyCredit": "Copiar crédito",
+    "copied": "Copiado",
+    "creditLine": "Foto: BRIA (Brazil-Ireland Association)",
+    "close": "Fechar"
+  },
+  "events": {
+    "career-readiness-2026": {
+      "title": "Career Readiness Program em fotos | BRIA",
+      "description": "Fotos da primeira edição presencial do Career Readiness Program da Brazil-Ireland Association (BRIA), realizada em 7 de novembro de 2026 em Dublin e Cork.",
+      "pill": "7 de novembro de 2026 · Dublin | Cork",
+      "brand": {
+        "mark": "crp-mark.svg",
+        "lines": ["Career", "Readiness"],
+        "small": "Program"
+      },
+      "titleLight": "Career Readiness,",
+      "titleBold": "em fotos",
+      "lede": "Um dia de aprendizado prático, Job Application Labs e networking para profissionais e estudantes brasileiros.",
+      "cover": {
+        "alt": "Participantes, palestrantes e facilitadores de RH reunidos no IBAT College Dublin, em frente à tela do Career Readiness Program",
+        "width": 1200,
+        "height": 675
+      },
+      "breadcrumb": "Career Readiness Program",
+      "shareText": "Career Readiness Program 2026, em fotos",
+      "about": {
+        "titleLight": "Sobre",
+        "titleBold": "o dia",
+        "blocks": [
+          {
+            "text": "Em 7 de novembro, a Brazil-Ireland Association (BRIA) realizou a primeira edição presencial do seu Career Readiness Program. Desde 2024, as sessões online do programa já apoiaram mais de 150 pessoas em busca de emprego. Desta vez, nos encontramos pessoalmente, em duas cidades no mesmo dia: Dublin, no IBAT College, e Cork, na Kino House.",
+            "emphasis": null,
+            "speakers": null
+          },
+          {
+            "text": "O Career Readiness: Job Application Lab reuniu profissionais e estudantes brasileiros para um dia de aprendizado prático, conhecimento especializado e networking, com foco em como funciona o recrutamento na Irlanda e na Europa.",
+            "emphasis": "Career Readiness: Job Application Lab",
+            "speakers": null
+          },
+          {
+            "text": "Nossos palestrantes foram:",
+            "emphasis": null,
+            "speakers": [
+              {
+                "name": "Hugo Faria",
+                "role": "Hula Career"
+              },
+              {
+                "name": "Ed Stanley",
+                "role": "IBAT College"
+              },
+              {
+                "name": "Gisela Florido",
+                "role": "HR Professional"
+              },
+              {
+                "name": "Beatriz Gilli",
+                "role": "EU Engineer"
+              },
+              {
+                "name": "Nayara Amancio",
+                "role": "HR Manager and Coach"
+              },
+              {
+                "name": "Louise Domingues",
+                "role": "RHF / BRIA"
+              },
+              {
+                "name": "Arthemis Medeiros",
+                "role": "LinkedIn"
+              }
+            ]
+          },
+          {
+            "text": "As sessões trataram de currículo e carta de apresentação, LinkedIn, sistemas de triagem de candidaturas (ATS), preparação para entrevistas com o método STAR e o mercado de trabalho irlandês.",
+            "emphasis": null,
+            "speakers": null
+          },
+          {
+            "text": "À tarde, os workshops viraram Job Application Labs. Em pequenos grupos organizados por área profissional, com apoio de facilitadores de RH, os participantes adaptaram currículos e cartas de apresentação a vagas reais e praticaram respostas de entrevista.",
+            "emphasis": null,
+            "speakers": null
+          },
+          {
+            "text": "Ao reunir especialistas de RH, profissionais do mercado e a comunidade brasileira na mesma sala, o Career Readiness segue construindo as conexões que ajudam o talento brasileiro a encontrar seu lugar no mercado de trabalho irlandês.",
+            "emphasis": null,
+            "speakers": null
+          }
+        ]
+      },
+      "thanks": "Obrigado aos profissionais de RH, aos voluntários e a todos que participaram.",
+      "partners": [
+        {
+          "label": "Locais",
+          "logos": [
+            {
+              "alt": "IBAT College Dublin",
+              "file": "ibat.webp",
+              "maxHeight": null
+            },
+            {
+              "alt": "Kino Events House Cork",
+              "file": "kino-house.webp",
+              "maxHeight": 88
+            }
+          ]
+        }
+      ],
+      "event": {
+        "name": "Career Readiness: Job Application Lab",
+        "startDate": "2026-11-07",
+        "endDate": null,
+        "places": [
+          {
+            "name": "IBAT College Dublin",
+            "locality": "Dublin"
+          },
+          {
+            "name": "Kino Events House",
+            "locality": "Cork"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "file": "IMG_0663.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 1 de 43"
+        },
+        {
+          "file": "IMG_0664.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 2 de 43"
+        },
+        {
+          "file": "IMG_0026.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 3 de 43"
+        },
+        {
+          "file": "IMG_0027.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 4 de 43"
+        },
+        {
+          "file": "IMG_0028.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 5 de 43"
+        },
+        {
+          "file": "IMG_0029.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 6 de 43"
+        },
+        {
+          "file": "IMG_0030.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 7 de 43"
+        },
+        {
+          "file": "IMG_0035.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 8 de 43"
+        },
+        {
+          "file": "IMG_0668.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 9 de 43"
+        },
+        {
+          "file": "IMG_0054.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 10 de 43"
+        },
+        {
+          "file": "IMG_0057.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 11 de 43"
+        },
+        {
+          "file": "IMG_0058.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 12 de 43"
+        },
+        {
+          "file": "IMG_0062.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 13 de 43"
+        },
+        {
+          "file": "IMG_0063.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 14 de 43"
+        },
+        {
+          "file": "IMG_0066.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 15 de 43"
+        },
+        {
+          "file": "IMG_0067.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 16 de 43"
+        },
+        {
+          "file": "IMG_0068.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 17 de 43"
+        },
+        {
+          "file": "IMG_0070.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 18 de 43"
+        },
+        {
+          "file": "IMG_0071.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 19 de 43"
+        },
+        {
+          "file": "IMG_0072.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 20 de 43"
+        },
+        {
+          "file": "IMG_0073.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 21 de 43"
+        },
+        {
+          "file": "IMG_0074.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 22 de 43"
+        },
+        {
+          "file": "IMG_0075.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 23 de 43"
+        },
+        {
+          "file": "IMG_0082.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 24 de 43"
+        },
+        {
+          "file": "IMG_0083.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 25 de 43"
+        },
+        {
+          "file": "IMG_0084.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 26 de 43"
+        },
+        {
+          "file": "IMG_0088.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 27 de 43"
+        },
+        {
+          "file": "IMG_0090.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 28 de 43"
+        },
+        {
+          "file": "IMG_0091.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 29 de 43"
+        },
+        {
+          "file": "IMG_0092.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 30 de 43"
+        },
+        {
+          "file": "IMG_0093.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 31 de 43"
+        },
+        {
+          "file": "IMG_0094.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 32 de 43"
+        },
+        {
+          "file": "IMG_0095.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 33 de 43"
+        },
+        {
+          "file": "IMG_0106.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 34 de 43"
+        },
+        {
+          "file": "IMG_0107.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 35 de 43"
+        },
+        {
+          "file": "20261107_135251.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 36 de 43"
+        },
+        {
+          "file": "20261107_141946.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 37 de 43"
+        },
+        {
+          "file": "20261107_150956.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 38 de 43"
+        },
+        {
+          "file": "IMG_3437.webp",
+          "width": 525,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 39 de 43"
+        },
+        {
+          "file": "IMG_3440.webp",
+          "width": 525,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 40 de 43"
+        },
+        {
+          "file": "20261107_165041.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 41 de 43"
+        },
+        {
+          "file": "20261107_165100.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 42 de 43"
+        },
+        {
+          "file": "IMG-20261107-WA0046.webp",
+          "width": 700,
+          "height": 525,
+          "alt": "Career Readiness Program, Dublin e Cork, 7 de novembro de 2026, foto 43 de 43"
+        }
+      ]
+    },
+    "linkedin-coach-2026": {
+      "title": "LinkedIn Coach: Gen Z Edition em fotos | BRIA",
+      "description": "Fotos do LinkedIn Coach: Gen Z Edition, sessão da BRIA para profissionais e estudantes brasileiros na sede do LinkedIn em Dublin, em 26 de novembro de 2026.",
+      "pill": "26 de novembro de 2026 · Dublin",
+      "brand": {
+        "mark": null,
+        "lines": ["LinkedIn", "Coach"],
+        "small": "Gen Z Edition"
+      },
+      "titleLight": "LinkedIn Coach,",
+      "titleBold": "em fotos",
+      "lede": "Uma tarde de orientações práticas, networking e dicas para construir um perfil no LinkedIn que se destaque aos olhos dos recrutadores.",
+      "cover": {
+        "alt": "Participantes e coaches do LinkedIn reunidos em frente ao letreiro do LinkedIn, na sede da empresa em Dublin",
+        "width": 1200,
+        "height": 675
+      },
+      "breadcrumb": "LinkedIn Coach: Gen Z Edition",
+      "shareText": "LinkedIn Coach: Gen Z Edition 2026, em fotos",
+      "about": {
+        "titleLight": "Sobre",
+        "titleBold": "o dia",
+        "blocks": [
+          {
+            "text": "Em 26 de novembro, a Brazil-Ireland Association (BRIA) levou mais de 40 profissionais e estudantes brasileiros à sede do LinkedIn em Dublin para o LinkedIn Coach: Gen Z Edition, uma sessão presencial sobre desenvolvimento profissional e crescimento na carreira.",
+            "emphasis": "LinkedIn Coach: Gen Z Edition",
+            "speakers": null
+          },
+          {
+            "text": "Parte da parceria entre a BRIA e o LinkedIn, a tarde foi uma oportunidade de aprender diretamente com coaches do LinkedIn, conhecer as ferramentas e os recursos da plataforma, fortalecer a presença online de cada participante e descobrir formas práticas de construir conexões profissionais relevantes.",
+            "emphasis": null,
+            "speakers": null
+          },
+          {
+            "text": "Foi mais do que um treinamento. Foi um espaço para se conectar, trocar experiências e apoiar a próxima geração de talentos brasileiros na Irlanda.",
+            "emphasis": null,
+            "speakers": null
+          }
+        ]
+      },
+      "thanks": "Obrigado aos coaches do LinkedIn e a todos que participaram.",
+      "partners": [
+        {
+          "label": "Local e parceiro",
+          "logos": [
+            {
+              "alt": "LinkedIn",
+              "file": null,
+              "maxHeight": null
+            }
+          ]
+        }
+      ],
+      "event": {
+        "name": "LinkedIn Coach: Gen Z Edition",
+        "startDate": "2026-11-26T14:30:00+00:00",
+        "endDate": "2026-11-26T17:00:00+00:00",
+        "places": [
+          {
+            "name": "LinkedIn Ireland headquarters",
+            "locality": "Dublin"
+          }
+        ]
+      },
+      "photos": [
+        {
+          "file": "IMG_1171.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 1 de 54"
+        },
+        {
+          "file": "IMG_6444.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 2 de 54"
+        },
+        {
+          "file": "IMG_6446.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 3 de 54"
+        },
+        {
+          "file": "IMG_6447.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 4 de 54"
+        },
+        {
+          "file": "IMG_1183.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 5 de 54"
+        },
+        {
+          "file": "IMG_6449.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 6 de 54"
+        },
+        {
+          "file": "IMG_6450.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 7 de 54"
+        },
+        {
+          "file": "IMG_6451.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 8 de 54"
+        },
+        {
+          "file": "IMG_6452.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 9 de 54"
+        },
+        {
+          "file": "IMG_6453.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 10 de 54"
+        },
+        {
+          "file": "IMG_6454.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 11 de 54"
+        },
+        {
+          "file": "IMG_6455.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 12 de 54"
+        },
+        {
+          "file": "IMG_1198.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 13 de 54"
+        },
+        {
+          "file": "IMG_1199.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 14 de 54"
+        },
+        {
+          "file": "IMG_1209.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 15 de 54"
+        },
+        {
+          "file": "IMG_1210.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 16 de 54"
+        },
+        {
+          "file": "IMG_1211.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 17 de 54"
+        },
+        {
+          "file": "IMG_1227.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 18 de 54"
+        },
+        {
+          "file": "IMG_1228.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 19 de 54"
+        },
+        {
+          "file": "IMG_1229.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 20 de 54"
+        },
+        {
+          "file": "IMG_1231.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 21 de 54"
+        },
+        {
+          "file": "IMG_1236.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 22 de 54"
+        },
+        {
+          "file": "IMG_1237.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 23 de 54"
+        },
+        {
+          "file": "IMG_1243.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 24 de 54"
+        },
+        {
+          "file": "IMG_1244.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 25 de 54"
+        },
+        {
+          "file": "IMG_1246.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 26 de 54"
+        },
+        {
+          "file": "IMG_1251.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 27 de 54"
+        },
+        {
+          "file": "IMG_1252.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 28 de 54"
+        },
+        {
+          "file": "IMG_1253.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 29 de 54"
+        },
+        {
+          "file": "IMG_1254.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 30 de 54"
+        },
+        {
+          "file": "IMG_1259.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 31 de 54"
+        },
+        {
+          "file": "IMG_1260.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 32 de 54"
+        },
+        {
+          "file": "IMG_1261.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 33 de 54"
+        },
+        {
+          "file": "IMG_1262.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 34 de 54"
+        },
+        {
+          "file": "IMG_1265.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 35 de 54"
+        },
+        {
+          "file": "IMG_1266.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 36 de 54"
+        },
+        {
+          "file": "IMG_1267.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 37 de 54"
+        },
+        {
+          "file": "IMG_1268.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 38 de 54"
+        },
+        {
+          "file": "IMG_1273.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 39 de 54"
+        },
+        {
+          "file": "IMG_1274.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 40 de 54"
+        },
+        {
+          "file": "IMG_1276.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 41 de 54"
+        },
+        {
+          "file": "IMG_1277.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 42 de 54"
+        },
+        {
+          "file": "IMG_1280.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 43 de 54"
+        },
+        {
+          "file": "IMG_1281.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 44 de 54"
+        },
+        {
+          "file": "IMG_1282.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 45 de 54"
+        },
+        {
+          "file": "IMG_1283.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 46 de 54"
+        },
+        {
+          "file": "IMG_1292.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 47 de 54"
+        },
+        {
+          "file": "IMG_1298.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 48 de 54"
+        },
+        {
+          "file": "IMG_1299.webp",
+          "width": 700,
+          "height": 394,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 49 de 54"
+        },
+        {
+          "file": "IMG_1301.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 50 de 54"
+        },
+        {
+          "file": "IMG_1304.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 51 de 54"
+        },
+        {
+          "file": "IMG_1305.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 52 de 54"
+        },
+        {
+          "file": "IMG_1310.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 53 de 54"
+        },
+        {
+          "file": "IMG_1324.webp",
+          "width": 394,
+          "height": 700,
+          "alt": "LinkedIn Coach: Gen Z Edition no LinkedIn em Dublin, 26 de novembro de 2026, foto 54 de 54"
+        }
+      ]
+    }
+  }
+}

@@ -1,5 +1,6 @@
 import CameraIcon from "@/components/Icons/CameraIcon";
 import DownloadSimpleIcon from "@/components/Icons/DownloadSimpleIcon";
+import ImagesIcon from "@/components/Icons/ImagesIcon";
 import { ReportContainer } from "@/components/sections/report-container";
 import { kalam, montserrat } from "@/components/sections/report-fonts";
 import { ReportFooter } from "@/components/sections/report-footer";
@@ -8,6 +9,7 @@ import { ReportHeader } from "@/components/sections/report-header";
 import { ReportPill } from "@/components/sections/report-pill";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/libs/utils";
+import { getGalleryPath } from "@/services/galleries";
 import {
   getReportChromeContent,
   getReportGalleryPageContent,
@@ -138,6 +140,7 @@ export const ReportGallery = ({ locale }: { locale: string }) => {
       <section className="relative z-2 -mt-20 md:-mt-[140px]">
         <ReportContainer>
           <ReportGalleryViewer
+            downloadPrefix="BRIA-launch-2026-"
             lightbox={content.lightbox}
             photos={content.photos}
             thanksCard={content.thanksCard}
@@ -175,6 +178,16 @@ export const ReportGallery = ({ locale }: { locale: string }) => {
             >
               {photoCredit.name}
             </a>
+          </p>
+          <p className="mt-9">
+            <Link
+              className="text-report-green inline-flex items-center gap-2 font-semibold underline underline-offset-4"
+              href={getGalleryPath("hub", locale)}
+              locale={locale}
+            >
+              <ImagesIcon className="size-5" />
+              {thanks.allGalleries}
+            </Link>
           </p>
         </ReportContainer>
       </section>
