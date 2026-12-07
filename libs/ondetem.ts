@@ -12,7 +12,6 @@ export type OndeTemEvent = {
 const PAGE_SIZE = 100;
 const MAX_PAGES = 10;
 const REQUEST_TIMEOUT_MS = 8000;
-const REVALIDATE_SECONDS = 300;
 const DISPLAY_TIME_ZONE = "Europe/Dublin";
 
 const ACCEPT_LANGUAGE_BY_LOCALE: Record<string, string> = {
@@ -68,7 +67,7 @@ const fetchEventsPage = async ({
         "Accept-Language": acceptLanguage,
         "X-API-Key": apiKey,
       },
-      next: { revalidate: REVALIDATE_SECONDS },
+      cache: "no-store",
       signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
     },
   );

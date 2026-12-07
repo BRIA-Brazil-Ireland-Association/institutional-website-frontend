@@ -75,5 +75,7 @@ export const useEvents = ({ locale }: { locale: string }) => {
   return useQuery({
     queryKey: ["events", locale],
     queryFn: () => fetchEvents({ locale }),
+    staleTime: 0,
+    gcTime: 0,
   });
 };

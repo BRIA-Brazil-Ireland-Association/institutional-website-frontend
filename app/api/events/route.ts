@@ -16,7 +16,7 @@ export async function GET(request: NextRequest) {
       { data: events },
       {
         headers: {
-          "Cache-Control": "public, s-maxage=300, stale-while-revalidate=600",
+          "Cache-Control": "no-store",
         },
       },
     );
